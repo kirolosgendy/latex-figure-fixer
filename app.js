@@ -95,7 +95,7 @@ function addGroup(id, title, files) {
   group.setAttribute("aria-labelledby", id);
   addText(group, "h3", title).id = id;
   if (id === "data") {
-    const note = addText(group, "p", "Tick only data for ordinary line plots. Leave out tables, histograms, scatter and stacked plots, plots with a logarithmic x axis and zoomed-in plots. Check your plots afterwards.");
+    const note = addText(group, "p", "Is your project timing out? Tick these too. In our test, plot data caused almost all of the wait. Tick only data for ordinary line plots. Leave out tables, histograms, scatter and stacked plots, plots with a logarithmic x axis and zoomed-in plots. Check your plots afterwards.");
     note.id = "data-note";
     group.setAttribute("aria-describedby", note.id);
     if (files.length > 1) {
